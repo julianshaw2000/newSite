@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carib212 Apartment Rental</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Header / Hero Section -->
+  <header class="h-screen w-full relative flex flex-col justify-between">
+    <!-- Navigation Bar -->
+    <nav class="flex items-center justify-between px-8 py-4 bg-white bg-opacity-40 fixed w-full z-10">
+      <div class="flex items-center gap-4">
+        <img src="images/overview.jpg" alt="Carib212 Logo" class="h-10 w-10 rounded-full hidden md:block">
+        <span class="font-bold text-xl text-teal-500">Carib212</span>
+      </div>
+      <ul class="hidden md:flex gap-8">
+        <li><a href="#adventures-section" class="hover:text-teal-500 transition">Adventures</a></li>
+        <li><a href="#apartments-section" class="hover:text-teal-500 transition">Apartments</a></li>
+        <li><a href="#booking-section" class="hover:text-teal-500 transition">Booking</a></li>
+      </ul>
+      <!-- Airbnb Button -->
+         
+      <a href= "https://www.airbnb.com/rooms/44134587?source_impression_id=p3_1614918663_1U86TPLw9DkawtLH&guests=1&adults=1"
+     
+       target="_blank" class="ml-4">
+        <img src="images/airbnb-logo.jpeg" alt="Airbnb" class="h-8 w-8">
+      </a>
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
+    </nav>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed top-16 left-0 w-full bg-white bg-opacity-90 flex flex-col items-center gap-6 py-8 z-20 hidden">
+      <a href="#adventures-section" class="text-lg">Adventures</a>
+      <a href="#apartments-section" class="text-lg">Apartments</a>
+      <a href="#booking-section" class="text-lg">Booking</a>
+    </div>
+    <!-- Hero Content -->
+    <div class="flex flex-col items-center justify-center h-full w-full bg-cover bg-center" style="background-image: url('images/overview.jpg');">
+    <h1 class="text-3xl md:text-4xl font-bold text-white drop-shadow-lg mb-8 text-center">Spectacular Sea Spot. Perfect for work or vacation</h1>
+    <a href="#booking-section" class="bg-teal-500 text-white px-8 py-4 rounded-lg shadow-lg text-xl font-semibold hover:bg-teal-600 transition flex items-center justify-center">Book Now</a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="mt-16">
+    <!-- Adventures Nearby Section -->
+    <section id="adventures-section" class="my-12 px-8">
+      <h2 class="text-3xl font-bold text-teal-500 mb-8 text-center">Adventures Nearby</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Adventure Card 1 -->
+        <div class="rounded-lg shadow-lg overflow-hidden bg-white">
+          <img src="images/attractions/bluehole.jpeg" alt="Blue Hole" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Blue Hole</h3>
+            <p class="text-gray-600">Discover the stunning turquoise waters and hidden caves of Blue Hole.</p>
+          </div>
+        </div>
+        <!-- Adventure Card 2 -->
+        <div class="rounded-lg shadow-lg overflow-hidden bg-white">
+          <img src="images/attractions/dunns.jpeg" alt="Dunn's River Falls" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Dunn's River Falls</h3>
+            <p class="text-gray-600">Climb the famous waterfalls and enjoy breathtaking views.</p>
+          </div>
+        </div>
+        <!-- Adventure Card 3 -->
+        <div class="rounded-lg shadow-lg overflow-hidden bg-white">
+          <img src="images/attractions/majestic.jpeg" alt="Chukka Park Rides" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Chukka Park Rides</h3>
+            <p class="text-gray-600">Experience thrilling rides and outdoor adventures at Chukka Park.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Apartments Carousel Section -->
+    <section id="apartments-section" class="my-12 px-8">
+      <h2 class="text-3xl font-bold text-teal-500 mb-8 text-center">Featured Apartments</h2>
+      <div class="relative max-w-4xl mx-auto">
+  <img id="carousel-image" src="images/living.avif" alt="Apartment" class="w-full h-76 object-cover rounded-lg shadow-lg">
+        <!-- Carousel Navigation -->
+        <button id="prev-btn" class="absolute inset-y-0 left-0 bg-white bg-opacity-70 p-4 rounded-r-lg top-1/2 -translate-y-1/2 shadow hover:bg-teal-500 hover:text-white transition">&#8592;</button>
+        <button id="next-btn" class="absolute inset-y-0 right-0 bg-white bg-opacity-70 p-4 rounded-l-lg top-1/2 -translate-y-1/2 shadow hover:bg-teal-500 hover:text-white transition">&#8594;</button>
+      </div>
+    </section>
+
+    <!-- Google Maps Section -->
+    <section class="my-12 px-8">
+      <h2 class="text-3xl font-bold text-teal-500 mb-8 text-center">Find Us</h2>
+      <p class="text-center mb-6">Located in the heart of paradise. Explore Carib212 on the map below.</p>
+      <div class="flex justify-center">
+       <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3876.893234567!2d-77.096231!3d18.41381!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8edafd8c053408d3:0xb75ee0702a6c50c4!2scarib212!5e0!3m2!1sen!2sjm!4v1694012345678!5m2!1sen!2sjm"
+            width="100%" height="100%" class="min-h-[250px] sm:min-h-[384px]" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>  </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking-section" class="my-12 px-8">
+      <h2 class="text-3xl font-bold text-teal-500 mb-8 text-center">Book Your Stay</h2>
+      <div class="bg-white rounded-lg shadow-lg p-8 text-center">
+        <p class="mb-4 flex flex-col items-center justify-center">
+          Contact Julian
+          <span class="inline-flex items-center gap-2 mt-2">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" width="22" height="22" class="inline-block align-middle" style="filter: drop-shadow(0 0 2px #25D366);">
+            UK: <a href="https://wa.me/447448154768" class="text-teal-500 hover:underline">+44 7448 154768</a>
+            <span class="mx-2">or</span>
+            JA: <a href="https://wa.me/18767071967" class="text-teal-500 hover:underline">876 707-1967</a>
+          </span>
+        </p>
+        <!-- Stripe Payment Form Placeholder -->
+        <div id="stripe-payment-form-container" class="my-4"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-200 text-gray-700 py-6 text-center mt-16">
+    &copy; 2025 Carib212. All rights reserved.
+  </footer>
+
+  <!-- JavaScript for Carousel and Mobile Menu -->
+  <script>
+    // Carousel images array (fixed extensions and paths)
+    const apartmentImages  = [
+    'images/sundown.jpeg',
+      'images/bathroom.avif',
+      'images/bathroom.avif',
+      'images/bedroom.avif',
+      'images/bedroom2.avif',
+      'images/entrance.avif',
+      'images/fridge.avif',
+      'images/kitchen.jpg',
+      'images/living2.jpg',
+      'images/living3.avif',
+      'images/office.avif',
+      'images/office2.avif',
+      'images/overview.jpg',
+      'images/parking.jpg',
+      'images/patio.jpg',
+      'images/patio2.avif',
+      'images/patio3.jpg',
+      'images/patio4.jpg',
+      'images/sundown.jpeg',
+      'images/view.avif',
+      'images/view2.jpg',
+      'images/view3.jpeg',
+      'images/whiteriver.jpg'
+    ];
+    let currentImage = 0;
+    const carouselImage = document.getElementById('carousel-image');
+    const prevBtn = document.getElementById('prev-btn');
+    const nextBtn = document.getElementById('next-btn');
+
+    function showImage(index) {
+      carouselImage.src = apartmentImages[index];
+    }
+    prevBtn.addEventListener('click', () => {
+      currentImage = (currentImage - 1 + apartmentImages.length) % apartmentImages.length;
+      showImage(currentImage);
+    });
+    nextBtn.addEventListener('click', () => {
+      currentImage = (currentImage + 1) % apartmentImages.length;
+      showImage(currentImage);
+    });
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth' });
+          mobileMenu.classList.add('hidden'); // Hide mobile menu after click
+        }
+      });
+    });
+  </script>
+</body>
+</html>
